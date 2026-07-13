@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+<body>
+
+  <div class="weather-app">
+
+    <div class="app-header">
+      <h1><i class="fa-solid fa-cloud-sun"></i> Weather App</h1>
+      <p>Search any city and check live weather</p>
+    </div>
+
+    <div class="search-box">
+      <input
+        type="text"
+        id="cityInput"
+        placeholder="Enter city name..."
+        autocomplete="off"
+      />
+      <button id="searchBtn">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+    </div>
+
+    <p id="errorMsg"></p>
+
+    <div class="weather-card" id="weatherCard">
+      <div class="weather-main">
+        <h2 id="cityName">New Delhi</h2>
+        <img id="weatherIcon" src="" alt="Weather Icon" />
+        <h1 id="temperature">--°C</h1>
+        <p id="weatherCondition">Weather Condition</p>
+      </div>
+
+      <div class="weather-details">
+        <div class="detail-box">
+          <i class="fa-solid fa-droplet"></i>
+          <div>
+            <span id="humidity">--%</span>
+            <p>Humidity</p>
+          </div>
+        </div>
+
+        <div class="detail-box">
+          <i class="fa-solid fa-wind"></i>
+          <div>
+            <span id="windSpeed">-- km/h</span>
+            <p>Wind Speed</p>
+          </div>
+        </div>
+
+        <div class="detail-box">
+          <i class="fa-solid fa-temperature-half"></i>
+          <div>
+            <span id="feelsLike">--°C</span>
+            <p>Feels Like</p>
+          </div>
+        </div>
+
+        <div class="detail-box">
+          <i class="fa-solid fa-gauge-high"></i>
+          <div>
+            <span id="pressure">-- hPa</span>
+            <p>Pressure</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
